@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+*.log
+.tmp/
+.vercel/
+
+# Local debug captures
+_debug_*.png
+_debug_*.jpg
+
+# Source mirrors not needed in deploy
+index.raw.html
+index.from-origin.html

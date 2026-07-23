@@ -1,0 +1,5 @@
+//  Merci-Michel [R]
+//  https://www.merci-michel.com/
+//  Build 20260401-160804
+
+import{_ as e,o as a,c as i,a as r,n as s}from"./vendor.BGeYFsBob24d0b8d.js";const t={class:"viewmaster__eye-image viewmaster__eye-image--current"},n=["src"],l={class:"viewmaster__eye-image viewmaster__eye-image--transition"},g=["src"],o=e({__name:"ViewmasterEye",props:{currentImageUrl:{type:String,required:!0},transitionImageUrl:{type:String,required:!0},isTransitioning:{type:Boolean,default:!1},side:{type:String,required:!0,validator:e=>["left","right"].includes(e)}},setup:e=>(o,m)=>(a(),i("div",{class:s(["viewmaster__eye",[`viewmaster__eye--${e.side}`,{"is-transitioning":e.isTransitioning}]])},[m[0]||(m[0]=r("span",{class:"transition-layer transition-layer--in"},null,-1)),m[1]||(m[1]=r("span",{class:"transition-layer transition-layer--out"},null,-1)),r("figure",t,[r("img",{src:e.currentImageUrl,alt:"",draggable:"false"},null,8,n)]),r("figure",l,[r("img",{src:e.transitionImageUrl,alt:"",draggable:"false"},null,8,g)])],2))},[["__scopeId","data-v-cf82cdb8"]]);export{o as default};

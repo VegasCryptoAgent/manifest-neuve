@@ -1,0 +1,23 @@
+{
+	"short_name": "Miu Miu - 2026 Bag Campaign",
+	"name": "Miu Miu - 2026 Bag Campaign",
+	"description": "Explore the new bag collection and discover something special",
+	"start_url": "/",
+	"background_color": "#000000",
+	"theme_color": "#000000",
+	"orientation": "portrait",
+	"icons": [
+		{
+			"src": "/icons/icon_192.png?v=ca51000",
+			"type": "image/png",
+			"sizes": "192x192",
+			"purpose": "maskable"
+		},
+		{
+			"src": "/icons/icon_512.png?v=ca51000",
+			"type": "image/png",
+			"sizes": "512x512"
+		}
+	],
+	"display": "fullscreen"
+}
