@@ -11,3 +11,4 @@ _debug_*.jpg
 # Source mirrors not needed in deploy
 index.raw.html
 index.from-origin.html
+.vercel

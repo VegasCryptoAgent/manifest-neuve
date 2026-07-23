@@ -37,9 +37,13 @@
     }
   ],
   "rewrites": [
-    { "source": "/room/:path*", "destination": "/index.html" },
-    { "source": "/en/room/:path*", "destination": "/en/index.html" },
-    { "source": "/en", "destination": "/en/index.html" },
-    { "source": "/en/", "destination": "/en/index.html" }
+    {
+      "source": "/en/:path((?!assets|b|vendors|icons).*)",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/:path((?!assets|b|vendors|icons|en|favicon\\.ico|manifest\\.webmanifest|share\\.png|baluchon-f3sng3o\\.manifest\\.json).*)",
+      "destination": "/index.html"
+    }
   ]
 }
